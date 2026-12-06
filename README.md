@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Sahyadri Sanghani
 
-<!--
-**sahyadri2810/sahyadri2810** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
+🔐 Cybersecurity Enthusiast
+🕵️ Interested in Digital Forensics
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning Cybersecurity.
+- Interested in Digital Forensics and Information Security.
+- Exploring network security and ethical hacking.
+- Building practical cybersecurity projects.
+
+Technical Interests
+
+- Cybersecurity
+- Digital Forensics
+- Network Security
+- Python Programming
+- Linux
+
+Tools I'm Learning
+
+- Kali Linux
+- Wireshark
+- Nmap
+- Autopsy
+- Git and GitHub
+
+My Goals
+
+- Build practical cybersecurity projects.
+- Improve my technical skills.
+- Learn digital forensic investigation.
+- Explore cybersecurity career opportunities.
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sahyadri-sanghani-670648400
